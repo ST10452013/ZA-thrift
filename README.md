@@ -1,1 +1,3 @@
 # ZA-thrift
+
+ZA Thrift is a South African pre-loved clothing web application developed by Tumelo Matlou (ST10452013). The system allows users to register, login, browse products, and view price popups when adding items to cart. Administrators can verify new users and perform full CRUD operations (add, update, delete users). The project uses HTML, CSS, JavaScript, PHP, and MySQL database running on XAMPP. To run the application, copy the zathrift folder to C:\xampp\htdocs\zathrift\, start Apache and MySQL in XAMPP, create a database called ClothingStore in phpMyAdmin, then open http://localhost/zathrift/login.php in your browser. Test credentials: user john_doe with password pass123, admin login email admin@zathrift.co.za with password admin123.
